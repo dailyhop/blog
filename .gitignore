@@ -1,0 +1,26 @@
+# ===== 閉架清單：這些資料夾只留在自己電腦，不交出去 =====
+# 原始素材（講義、截圖、筆記原稿）
+raw/
+# AI 整理的概念頁（閱讀記憶）
+wiki/
+
+# ===== 個人設定與機密 =====
+.obsidian
+.env
+.env.*
+*.key
+*.pem
+private/
+
+# ===== 程式自動產生的檔案 =====
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.quartz-cache
+.quartz/
+quartz/cli/tui/dist/
+.turbo/
+.DS_Store
+.replit
+replit.nix
