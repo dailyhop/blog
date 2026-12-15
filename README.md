@@ -1,6 +1,6 @@
 # 我的網工學習部落格
 
-網址：https://huikin0527.github.io/blog
+網址：https://dailyhop.github.io/blog
 
 用 Obsidian 寫文章，AI 幫忙歸檔、檢查、交稿，Quartz 排版，GitHub Pages 上架。
 

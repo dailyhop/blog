@@ -96,4 +96,4 @@ description: 一句話說明
 | 看要交出去的清單 | `git status` |
 | 存檔 | `git add <檔案>`、`git commit -m "說明"` |
 | 上傳 | `git push`（人類 OK 後） |
-| 網站網址 | https://huikin0527.github.io/blog |
+| 網站網址 | https://dailyhop.github.io/blog |

@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics: null
   locale: zh-TW
-  baseUrl: huikin0527.github.io/blog
+  baseUrl: dailyhop.github.io/blog
   ignorePatterns:
     - private
     - templates
@@ -228,7 +228,7 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/huikin0527/blog
+        GitHub: https://github.com/dailyhop/blog
         Quartz: https://quartz.jzhao.xyz
     layout:
       position: footer
