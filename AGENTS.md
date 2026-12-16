@@ -11,7 +11,7 @@
 |---|---|---|---|
 | `raw/` | 人類放 | ❌ 不公開 | 講義、截圖、筆記原稿。**只收不改**，AI 只讀。 |
 | `wiki/` | AI | ❌ 不公開 | 概念頁、`index.md` 目錄、`log.md` 日誌。是人類的閱讀記憶。 |
-| `content/` | 人類 | ✅ 公開 | 要上網的文章。`content/posts/` 放文章，`content/attachments/` 放圖片。 |
+| `content/` | 人類 | ✅ 公開 | 要上網的文章。`content/posts/` 放文章，`content/心得/` 放上課心得，`content/attachments/` 放圖片。 |
 | `content/templates/` | 人類 | ❌（Quartz 設定排除） | Obsidian 文章範本。 |
 
 - `raw/`、`wiki/` 靠 `.gitignore`（閉架清單）擋住，不會被交出去。
@@ -21,7 +21,7 @@
 ## 二、命名與格式
 
 - 繁體中文（台灣用語）。
-- 文章檔名：`content/posts/YYYY-MM-DD-標題.md`。
+- 文章檔名：`content/posts/YYYY-MM-DD-標題.md`；上課心得：`content/心得/YYYY-MM-DD-標題.md`。
 - 概念頁檔名：`wiki/concepts/概念名.md`，例如 `VLAN.md`、`OSI 模型.md`。同義詞放 `aliases`，不另開檔。
 - 一律用 Obsidian 雙中括號連結 `[[名稱]]`。
 
